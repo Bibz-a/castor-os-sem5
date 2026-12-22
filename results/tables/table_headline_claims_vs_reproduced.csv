@@ -1,0 +1,10 @@
+Claim,Paper,Reproduced
+Castor reduces average JCT vs. Tiresias / Pollux / Lucid,26-52 %,-41 to 21 % (negative = Castor worse); Castor is worse than the baseline in 4 of 7 settings
+Castor beats first-fit sharing SJF-FFS,up to 20 %,"Philly 42.1 %, Venus 2.2 %"
+"Castor vs. Lucid, Venus sim, avg JCT / queuing time",13.7 % / 55 %,-35.5 % / 19.2 %
+IR predictor RMSE (job0 / job1),0.06 / 0.07,0.588 / 0.611 (5-fold CV over 92 measured model pairs; always guessing the mean gives 1.222); different hardware/indicators - not directly comparable
+Sanity: Lucid baseline actually shares GPUs,n/a,threshold 2.0; mean 3.5 sharing decisions per run (0 = Lucid is just SJF)
+Sharing-benefit deviation XGBoost vs. fitting,< 10 %,10.9 %
+MPS lowers BERT's IR vs. time slicing,up to 43 %,up to 35 %
+"Castor needs fewer queued GPU idle cycles (0 % SM activity share, physical)",<15 % / <10 % (Philly/Venus),45 % / 52 %
+Theorem 1 holds (min JCT at kappa = 0 or T_A),proof,100.0 % of 3000 random pairs; closed-form rule agrees in 100.0 % of case-2 pairs

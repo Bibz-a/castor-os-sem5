@@ -1,0 +1,19 @@
+ingredient,source
+"all-reduce constants a', β' (Eq. 2)","MEASURED (2 GPUs, NCCL/gloo), normalised to ~20 GB/s (x1/5.2) to match the compute normalisation"
+"iteration-time model a, β (Eq. 1), gradient size, memory","MEASURED on Tesla T4, compute times normalised to A6000 (x1/7.59)"
+GPU memory per job,MEASURED torch peak (batch-size fit) + 0.4 GB ASSUMED CUDA-context overhead (CTX_GB)
+"co-location slow-downs xi, time slicing",MEASURED (112 pair runs on Tesla T4); unmeasured combinations filled by a fitted regressor
+"co-location slow-downs xi, MPS",MEASURED with NVIDIA MPS
+hardware indicators for the IR predictor,"MEASURED proxies (FLOPs/time, NVML utilisation, PCIe) - DCGM counters are not available on Kaggle"
+workload: Venus,REAL Helios-Venus trace (busy windows)
+workload: Philly,REAL Microsoft Philly trace (busy windows)
+job -> DL model mapping,random draw from the paper's model pools (traces carry no model labels; same as paper)
+"32 x A6000 physical cluster (Table IV, Figs. 9, 10a, 11a)",SIMULATED at the same size (4 x 8 GPUs)
+large simulation cluster size,"Philly: 128 GPUs, Venus: 128 GPUs (paper: 128; reduced only if the load calibration could not otherwise reach the paper's FIFO queueing share)"
+baselines Pollux / Lucid,simplified re-implementations (not the original code); Lucid xi threshold 2.0 chosen on tuning seeds
+simulator fidelity vs a real testbed,NOT TESTED (only a noise-robustness self-check)
+number of measured co-location pairs,"112 time slicing + 112 MPS, on Tesla T4 (not an A6000)"
+N1 robustness study,"decision xi = true xi x (1 + error), noise grain 'pair'; XGBoost error from grouped 5-fold CV on MEASURED pairs"
+N2 aging,max wait W = p90/p95/p99 of plain SJF queueing delay (tuning seeds 100-102); aged job gets a reservation; EASY backfilling (no sharing with jobs the reservation waits for)
+N3 sharing margin / queue cost,"gamma and lambda tuned on seeds [100, 101, 102], tested on the reported seeds; share only if (T_share + lambda*Q*dT_A*G_A/N)*(1+gamma) < T_wait (a heuristic, not a theorem)"
+N3c scale check,"128-GPU simulation of the same workloads; offered load rho in [1.0, 2.0, 4.0, 8.0]; tuned (gamma, lambda) transferred from the calibrated cluster size"

@@ -1,0 +1,9 @@
+Policy,Preemptive,Elastic,GPU sharing,Heuristic,Needs
+FIFO,no,no,no,no,no
+SJF,no,no,no,yes,perfect job info
+SSF,no,no,no,yes,perfect job info
+Tiresias,yes,no,no,yes,none
+Pollux,yes,yes (batch size + GPUs),no,no,gradient statistics
+Lucid,no,no,restricted (non-distributed jobs),yes,profiling + prediction
+SJF-FFS,no,no,greedy first-fit,yes,job durations
+Castor,no,no (gradient accumulation keeps accuracy),"intelligent, any job pair",yes,one-time profiling + IR prediction

@@ -24,16 +24,20 @@ On a shared GPU cluster, training jobs wait in a queue for GPUs. Castor lets a w
 ```
 proj/
 ├── README.md                     ← this file
+├── requirements.txt              ← Python packages
 ├── code_notebooks/
 │   ├── final-castor-v4-1.ipynb   ← full notebook (~1 h on Kaggle, measures the GPUs live)
 │   ├── demo_version.ipynb        ← live-demo notebook (same code, a few minutes)
 │   └── castor-demo-data.zip      ← data for the demo: traces, GPU profile, full-run results
-├── original_paper/
-│   └── Castor_Optimizing_..._Intelligent_Colocation.pdf
+├── results/                      ← raw output of the full Kaggle run
+│   ├── tables/                   ← 38 CSV files
+│   ├── figures/                  ← the notebook's figures (PDF)
+│   └── profiling/                ← cached GPU measurements (JSON) and the profiling scripts
 ├── presentation/
 │   └── Final Presentation  OS Project.pdf
 └── report/
-    └── OS Project Report.pdf
+    ├── OS Project Report.pdf
+    └── make_figures.py           ← redraws the report's figures from results/
 ```
 
 Inside `castor-demo-data.zip`:
@@ -48,6 +52,28 @@ Inside `castor-demo-data.zip`:
 ---
 
 ## How to run
+
+### Build: set up the environment
+
+Kaggle and Colab already have everything except the packages the notebooks install themselves, so you can go straight to option A or B. To work on your own computer (Python 3.10 or newer):
+
+```
+git clone https://github.com/Bibz-a/castor-os-sem5.git
+cd castor-os-sem5
+python -m venv .venv
+.venv\Scripts\activate          # Linux/macOS: source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+To get exactly the version described in the report, run `git checkout v1.0` after cloning.
+
+To redraw the report's figures from the raw results (no GPU needed, under a minute):
+
+```
+python report/make_figures.py
+```
+
+The PDFs are written to `report/latex/figures/`.
 
 ### Option A: live demo (a few minutes)
 1. Open `code_notebooks/demo_version.ipynb` in **Google Colab** or **Kaggle**, with a GPU runtime if available.
@@ -148,3 +174,25 @@ At 128 GPUs Castor still **queues less** than SJF (Philly 1.95 h vs 2.44 h), but
 | **RHO** | Load factor that compresses trace arrivals so the cluster is busy |
 
 See the report (`report/OS Project Report.pdf`) for the full write-up and the presentation for the summary slides.
+
+---
+
+## Raw results
+
+Every number in the report comes from `results/tables/`. The most useful files:
+
+| File | Contents |
+|---|---|
+| `table04_physical_makespan_jct.csv` | 32-GPU makespan and mean JCT, ours and the paper's |
+| `table05_sim_philly_large_small.csv`, `table06_sim_venus_large_small.csv` | 128-GPU JCT and queue time |
+| `table_profile_pair_slowdowns.csv` | Every measured co-location slowdown |
+| `table_novelty1_robustness_curve.csv` | Study 1, prediction error |
+| `table_novelty2_aging_starvation.csv` | Study 2, aging |
+| `table_novelty3_*.csv`, `table_novelty3c_scale_check_128gpu.csv` | Study 3, selective sharing and load sweep |
+| `table_data_provenance.csv` | What was measured, taken from real traces, simulated or assumed |
+
+## Version and citation
+
+The report describes release **v1.0** of this repository. Cite it as:
+
+> A. Ur Rahman, M. Saboor, T. Iqbal, L. Ahmed, and F. Ameer, "castor-os-sem5: A reproduction and extension of Castor," GitHub repository, release v1.0, 2026. https://github.com/Bibz-a/castor-os-sem5

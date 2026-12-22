@@ -1,0 +1,11 @@
+Workload,Policy,makespan error (%),avg JCT error (%),note
+Philly,FIFO,2.48,2.89,self-consistency under noise only; NOT testbed fidelity (paper: < 5 % vs real testbed)
+Philly,SJF,1.85,3.14,self-consistency under noise only; NOT testbed fidelity (paper: < 5 % vs real testbed)
+Philly,Tiresias,1.71,2.88,self-consistency under noise only; NOT testbed fidelity (paper: < 5 % vs real testbed)
+Philly,Lucid,1.85,3.14,self-consistency under noise only; NOT testbed fidelity (paper: < 5 % vs real testbed)
+Philly,Castor,3.09,8.77,self-consistency under noise only; NOT testbed fidelity (paper: < 5 % vs real testbed)
+Venus,FIFO,0.89,2.56,self-consistency under noise only; NOT testbed fidelity (paper: < 5 % vs real testbed)
+Venus,SJF,0.68,1.79,self-consistency under noise only; NOT testbed fidelity (paper: < 5 % vs real testbed)
+Venus,Tiresias,0.66,6.7,self-consistency under noise only; NOT testbed fidelity (paper: < 5 % vs real testbed)
+Venus,Lucid,0.68,1.79,self-consistency under noise only; NOT testbed fidelity (paper: < 5 % vs real testbed)
+Venus,Castor,0.51,3.87,self-consistency under noise only; NOT testbed fidelity (paper: < 5 % vs real testbed)

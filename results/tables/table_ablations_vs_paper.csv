@@ -1,0 +1,11 @@
+Workload,Experiment,Reproduced value A,Reproduced value B,Paper value A,Paper value B
+Philly,Fig13 Castor (XGBoost IR),23898.04,2.91,2957.0,1.2
+Philly,Fig13 Castor (fitting / true IR),23737.69,2.62,2998.0,1.19
+Philly,Fig14 SJF-FFS,41277.51,2.93,2965.0,1.12
+Philly,Fig15 relative JCT/makespan/queue w/o MPS,0.96,1.0,1.04,1.33
+Philly,Fig15 GPU util % (MPS / w/o MPS),44.35,45.47,60.6,44.1
+Venus,Fig13 Castor (XGBoost IR),18221.38,11.02,5240.0,1.21
+Venus,Fig13 Castor (fitting / true IR),16176.51,12.25,5283.0,1.17
+Venus,Fig14 SJF-FFS,18634.67,11.42,5945.0,1.06
+Venus,Fig15 relative JCT/makespan/queue w/o MPS,0.89,0.99,1.81,1.19
+Venus,Fig15 GPU util % (MPS / w/o MPS),44.49,44.26,59.1,48.1

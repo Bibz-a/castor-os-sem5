@@ -1,0 +1,5 @@
+setting,oracle JCT (s),SJF JCT (s),SJF-FFS JCT (s),Castor+XGBoost JCT (s),oracle vs SJF,±10 % noise,±20 % noise,±40 % noise,break-even vs SJF-FFS,break-even vs SJF,XGBoost error (equiv. ±%),best over-estimation margin
+"Philly, 32-GPU",131.3,187.7,250.9,130.2,-24.6 % ± 13.1,+0.1 % ± 0.4,+0.0 % ± 0.2,+3.6 % ± 3.8,> ±60 % (never reached),> ±60 % (never reached),38.6,+5 %: -0.6 % ± 1.3
+"Venus, 32-GPU",85.2,128.2,147.9,84.9,-26.0 % ± 13.6,-0.1 % ± 0.8,-1.5 % ± 2.9,+1.4 % ± 4.2,> ±60 % (never reached),> ±60 % (never reached),38.6,+40 %: -2.4 % ± 3.3
+"Philly, 128-GPU sim",23737.7,21196.2,41277.5,23898.0,+13.1 % ± 10.0,+1.1 % ± 6.7,+2.4 % ± 4.9,+10.2 % ± 19.7,> ±60 % (never reached),never: Castor is not better even with the true ξ,38.6,+10 %: -5.3 % ± 5.0
+"Venus, 128-GPU sim",16176.5,13474.3,18634.7,18221.4,+27.0 % ± 17.5,-6.4 % ± 6.2,+1.7 % ± 13.2,+6.0 % ± 16.6,> ±60 % (never reached),never: Castor is not better even with the true ξ,38.6,+5 %: -7.7 % ± 14.7

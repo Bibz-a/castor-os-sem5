@@ -1,0 +1,5 @@
+threshold,mean JCT vs SJF (1 = same),mean sharing decisions per run,Philly/phys,Venus/phys,Philly/sim,Venus/sim
+1.2,0.998,1.417,1.0,1.0,0.987,1.004
+1.5,0.998,2.167,1.0,1.0,0.988,1.004
+2.0,0.995,3.167,1.0,1.0,0.988,0.992
+3.0,1.01,9.417,1.0,1.0,1.025,1.016

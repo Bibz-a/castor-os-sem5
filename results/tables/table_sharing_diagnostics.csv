@@ -1,0 +1,9 @@
+setting,workload,policy,GPUs,jobs per run,mean sharing decisions,% of jobs started by sharing,lucid calls,lucid not_single_gpu,lucid no_single_gpu_runner,lucid rejected_mem,lucid rejected_xi,lucid shared
+32-GPU physical,Philly,Castor,32,30,10.1,33.67,,,,,,
+32-GPU physical,Philly,Lucid,32,30,0.0,0.0,114.0,106.7,7.3,0.0,0.0,0.0
+32-GPU physical,Venus,Castor,32,60,19.5,32.5,,,,,,
+32-GPU physical,Venus,Lucid,32,60,0.0,0.0,199.7,169.4,29.3,0.0,8.0,0.0
+large simulation,Philly,Castor,128,240,100.0,41.67,,,,,,
+large simulation,Philly,Lucid,128,240,9.17,3.82,5226.33,4837.33,1.0,117.33,6994.17,9.17
+large simulation,Venus,Castor,128,240,171.83,71.6,,,,,,
+large simulation,Venus,Lucid,128,240,9.67,4.03,12648.0,11618.83,0.0,79.5,9524.0,9.67

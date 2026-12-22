@@ -1,0 +1,14 @@
+Name,Description
+S / N,Set of servers / GPUs in the cluster
+J,The job set
+G_j,# of GPUs requested by job j
+J_k,The k-th job
+G(J_k),Set of GPUs used by J_k
+a_k,Arrival time of J_k
+B_k,Mini-batch size per GPU used by J_k
+I_k,# of iterations that J_k needs to run
+t_k,Execution time of one iteration of J_k
+L_k,Total execution time of J_k running solely
+T_k,Completion time of job k
+E_k,Timestamp when J_k is finished
+F,Set of feasible scheduling solutions

@@ -1,0 +1,14 @@
+# Simulator, predictor and figures
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn
+xgboost
+jupyter
+# report/make_figures.py reads one vector figure back
+pymupdf
+# GPU profiling only (needs an NVIDIA GPU)
+torch
+torchvision
+nvidia-ml-py

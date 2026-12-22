@@ -1,0 +1,11 @@
+Indicator,Meaning
+FLOPS_UTIL,Achieved FLOP/s of the training step divided by the measured FP32 matmul peak (proxy for FP32A/SMACT)
+GPU_UTIL,NVML GPU utilisation while the job runs alone
+MEM_UTIL,NVML memory-controller utilisation (proxy for DRAMA)
+ARITH_INT,FLOPs per parameter byte (arithmetic-intensity proxy)
+PCIE_TX,PCIe TX throughput (GB/s)
+PCIE_RX,PCIe RX throughput (GB/s)
+GRAD_MB,Gradient size M in MB (communication volume)
+MEM_GB,GPU memory used (GB)
+ITER_TIME_S,Solo iteration time (s)
+BATCH,Per-GPU (sub-)batch size

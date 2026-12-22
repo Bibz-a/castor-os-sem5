@@ -1,0 +1,16 @@
+Setting,Workload,Baseline,Castor avg-JCT reduction (%)
+32-GPU,Philly,Tiresias,20.7
+32-GPU,Philly,SJF,30.6
+32-GPU,Philly,FIFO,68.0
+32-GPU,Venus,Tiresias,7.6
+32-GPU,Venus,SJF,33.8
+32-GPU,Venus,FIFO,65.5
+128-GPU sim,Philly,Tiresias,6.9
+128-GPU sim,Philly,Pollux,-8.8
+128-GPU sim,Philly,Lucid,-11.5
+128-GPU sim,Philly,SJF,-12.7
+128-GPU sim,Philly,FIFO,47.2
+128-GPU sim,Venus,Tiresias,-40.9
+128-GPU sim,Venus,Lucid,-35.5
+128-GPU sim,Venus,SJF,-35.2
+128-GPU sim,Venus,FIFO,60.9
